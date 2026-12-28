@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekflora · Weekly planner</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>✿ Weekflora</strong><div class="row"><small id="status" role="status">Local only</small><button id="backup">Export</button><button id="restore">Restore</button><input id="file" type="file" accept=".json" hidden></div></header>
+<main>
+<section id="garden">
+<div class="copy"><small>MY WEEKLY GARDEN</small><h1 id="greeting">Hello, there</h1><span id="flowers"></span></div>
+<svg viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="735" cy="83" r="52" fill="#fff7d6"/>
+<path fill="#b9b4de" d="M0 180L180 90 315 180 490 65 610 154 678 114 745 173 870 40 1000 145V240H0Z"/>
+<path fill="#fff5f9" d="M442 97L490 65 536 99 493 83 483 91 479 84ZM817 96L870 40 929 87 892 72 885 85 867 62 851 80 847 73Z"/>
+<path fill="#91b6bb" d="M0 152Q272 102 520 177T1000 118V240H0Z"/>
+<path fill="#cee7eb" d="M0 175H1000V240H0Z"/>
+<path fill="#99c9af" d="M0 140Q238 141 460 200T1000 155V240H0Z"/>
+<path fill="#78b39d" d="M0 198Q159 160 458 210T1000 180V240H0Z"/>
+<g id="plants"></g></svg>
+</section>
+<div class="row between"><h2 id="range"></h2><div class="row"><button id="prev" aria-label="Previous week">←</button><button id="today">Today</button><button id="next" aria-label="Next week">→</button></div></div>
+<div id="week"></div>
+<div class="columns">
+<section class="card"><small id="date"></small><h2>Today’s plan</h2>
+<form id="task"><input required maxlength="100" aria-label="New task" placeholder="What needs doing?"><button>Add task</button></form><div id="tasks"></div></section>
+<section class="card"><small>DAILY RITUALS</small><h2>Habits</h2>
+<form id="habit"><input required maxlength="60" aria-label="New daily habit" placeholder="A small daily ritual"><button>Add habit</button></form><div id="habits"></div></section>
+</div>
+<section class="card"><label for="note">One thing I want to remember</label><textarea id="note" rows="2" placeholder="A small win, a thought, a moment…"></textarea></section>
+</main>
+<footer><label>First name <input id="name" maxlength="30" placeholder="Optional"></label><p>Stored in this browser on this device. Export a copy before switching browsers or clearing data. Backups contain your entries in plain text.</p></footer>
+<script src="model.js"></script><script src="app.js"></script>
+</html>
